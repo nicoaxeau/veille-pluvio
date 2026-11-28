@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-11-27T18:56:00+00:00",
+ "maj": "2026-11-28T17:30:59+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -2033,13 +2033,6 @@
    "episode": "2026-11-25",
    "etape": "a_venir"
   },
-  "15|2026-08-27|A": {
-   "dept": "Cantal",
-   "serie": "A",
-   "episode": "2026-08-27",
-   "etape": "abandonne",
-   "motif": "anterieur a la bascule du 2026-10-14"
-  },
   "15|2026-10-07|A": {
    "dept": "Cantal",
    "serie": "A",
@@ -2058,6 +2051,12 @@
    "episode": "2026-11-16",
    "etape": "mail2_a_venir"
   },
+  "18|2026-11-26|B": {
+   "dept": "Cher",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "a_venir"
+  },
   "19|2026-11-17|B": {
    "dept": "Corrèze",
    "serie": "B",
@@ -2068,7 +2067,7 @@
    "dept": "Côte-d'Or",
    "serie": "B",
    "episode": "2026-11-21",
-   "etape": "a_venir"
+   "etape": "a_monter"
   },
   "22|2026-11-02|B": {
    "dept": "Côtes-d'Armor",
@@ -2093,7 +2092,7 @@
    "dept": "Creuse",
    "serie": "B",
    "episode": "2026-11-21",
-   "etape": "a_venir"
+   "etape": "a_monter"
   },
   "24|2026-10-06|A": {
    "dept": "Dordogne",
@@ -2153,7 +2152,7 @@
    "dept": "Jura",
    "serie": "B",
    "episode": "2026-11-21",
-   "etape": "a_venir"
+   "etape": "a_monter"
   },
   "40|2026-10-07|A": {
    "dept": "Landes",
@@ -2166,6 +2165,12 @@
    "serie": "A",
    "episode": "2026-11-16",
    "etape": "mail2_a_venir"
+  },
+  "46|2026-11-26|B": {
+   "dept": "Lot",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "a_venir"
   },
   "50|2026-10-23|B": {
    "dept": "Manche",
@@ -2208,13 +2213,6 @@
    "serie": "A",
    "episode": "2026-11-17",
    "etape": "mail2_a_venir"
-  },
-  "63|2026-08-27|A": {
-   "dept": "Puy-de-Dôme",
-   "serie": "A",
-   "episode": "2026-08-27",
-   "etape": "abandonne",
-   "motif": "anterieur a la bascule du 2026-10-14"
   },
   "69|2026-11-17|B": {
    "dept": "Rhône",
@@ -2305,7 +2303,7 @@
    "dept": "Haute-Vienne",
    "serie": "B",
    "episode": "2026-11-20",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "90|2026-11-18|B": {
    "dept": "Territoire de Belfort",
