@@ -4,6 +4,27 @@
   <title>Veille pluviometrique Ax'eau : brouillons a envoyer</title>
   <link>https://nicoaxeau.github.io/veille-pluvio/</link>
   <description>Un element par brouillon pret et pas encore envoye.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 18:43:37 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 19:35:11 +0000</lastBuildDate>
+  <item>
+    <title>À envoyer le 30/11/2026 : mail 1 Côte-d'Or</title>
+    <link>https://app.mailjet.com/campaigns/draft/15115647/edit</link>
+    <guid isPermaLink="false">brouillon-15115647</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-11-30</description>
+  </item>
+  <item>
+    <title>À envoyer le 30/11/2026 : mail 1 Jura</title>
+    <link>https://app.mailjet.com/campaigns/draft/15115648/edit</link>
+    <guid isPermaLink="false">brouillon-15115648</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-11-30</description>
+  </item>
+  <item>
+    <title>À envoyer le 30/11/2026 : mail 1 Savoie</title>
+    <link>https://app.mailjet.com/campaigns/draft/15115649/edit</link>
+    <guid isPermaLink="false">brouillon-15115649</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-11-30</description>
+  </item>
 </channel>
 </rss>

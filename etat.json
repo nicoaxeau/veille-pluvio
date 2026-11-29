@@ -99,6 +99,10 @@
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
+  "21|2026-11-21|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-11-29"
+  },
   "22|2026-11-02|B": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-08",
@@ -112,6 +116,10 @@
    "mail2_envoye_le": "2026-10-21"
   },
   "23|2026-11-20|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-21|B": {
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
@@ -172,6 +180,10 @@
    "mail1_monte_le": "2026-10-13",
    "mail1_envoye_le": "2026-10-14",
    "mail2_envoye_le": "2026-10-28"
+  },
+  "39|2026-11-21|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-11-29"
   },
   "40|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -237,6 +249,10 @@
    "etape": "mail1_envoye",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
+  },
+  "73|2026-11-22|A": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-11-29"
   },
   "74|2026-11-15|B": {
    "etape": "mail1_envoye",
@@ -1957,6 +1973,45 @@
     "clics": 0,
     "desabos": 1
    }
+  },
+  "15115647": {
+   "cle": "21|2026-11-21|B",
+   "dept": "21",
+   "nom_dept": "Côte-d'Or",
+   "serie": "B",
+   "episode": "2026-11-21",
+   "etape": "mail1",
+   "monte_le": "2026-11-29",
+   "envoi_prevu": "2026-11-30",
+   "liste_id": 10663083,
+   "titre": "J+7 - Pluies - Côte-d'Or",
+   "objet": "Côte-d'Or : après un mois pluvieux"
+  },
+  "15115648": {
+   "cle": "39|2026-11-21|B",
+   "dept": "39",
+   "nom_dept": "Jura",
+   "serie": "B",
+   "episode": "2026-11-21",
+   "etape": "mail1",
+   "monte_le": "2026-11-29",
+   "envoi_prevu": "2026-11-30",
+   "liste_id": 10663084,
+   "titre": "J+7 - Pluies - Jura",
+   "objet": "Jura : après un mois pluvieux"
+  },
+  "15115649": {
+   "cle": "73|2026-11-22|A",
+   "dept": "73",
+   "nom_dept": "Savoie",
+   "serie": "A",
+   "episode": "2026-11-22",
+   "etape": "mail1",
+   "monte_le": "2026-11-29",
+   "envoi_prevu": "2026-11-30",
+   "liste_id": 10663085,
+   "titre": "J+7 - Pluies - Savoie",
+   "objet": "Savoie : après les fortes pluies"
   }
  },
  "detection_cron": {
