@@ -77,6 +77,10 @@
    "etape": "abandonne",
    "motif": "mail 1 non envoyé, décision du 07/10/2026"
   },
+  "14|2026-11-25|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-01"
+  },
   "15|2026-10-07|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-13",
@@ -123,6 +127,10 @@
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
+  "23|2026-11-22|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
   "24|2026-10-06|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-08",
@@ -162,6 +170,10 @@
    "mail1_monte_le": "2026-10-07",
    "mail1_envoye_le": "2026-10-07",
    "mail2_envoye_le": "2026-10-21"
+  },
+  "30|2026-11-24|A": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-01"
   },
   "33|2026-10-06|A": {
    "etape": "mail2_envoye",
@@ -2012,6 +2024,32 @@
    "liste_id": 10663085,
    "titre": "J+7 - Pluies - Savoie",
    "objet": "Savoie : après les fortes pluies"
+  },
+  "15117733": {
+   "cle": "14|2026-11-25|B",
+   "dept": "14",
+   "nom_dept": "Calvados",
+   "serie": "B",
+   "episode": "2026-11-25",
+   "etape": "mail1",
+   "monte_le": "2026-12-01",
+   "envoi_prevu": "2026-12-02",
+   "liste_id": 10663495,
+   "titre": "J+7 - Pluies - Calvados",
+   "objet": "Calvados : après un mois pluvieux"
+  },
+  "15117734": {
+   "cle": "30|2026-11-24|A",
+   "dept": "30",
+   "nom_dept": "Gard",
+   "serie": "A",
+   "episode": "2026-11-24",
+   "etape": "mail1",
+   "monte_le": "2026-12-01",
+   "envoi_prevu": "2026-12-01",
+   "liste_id": 10663496,
+   "titre": "J+7 - Pluies - Gard",
+   "objet": "Gard : après les fortes pluies"
   }
  },
  "detection_cron": {
