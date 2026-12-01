@@ -104,8 +104,9 @@
    "mail1_envoye_le": "2026-11-24"
   },
   "21|2026-11-21|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-11-29"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-11-29",
+   "mail1_envoye_le": "2026-11-30"
   },
   "22|2026-11-02|B": {
    "etape": "mail2_envoye",
@@ -194,8 +195,9 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "39|2026-11-21|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-11-29"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-11-29",
+   "mail1_envoye_le": "2026-11-30"
   },
   "40|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -263,8 +265,9 @@
    "mail1_envoye_le": "2026-11-24"
   },
   "73|2026-11-22|A": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-11-29"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-11-29",
+   "mail1_envoye_le": "2026-11-30"
   },
   "74|2026-11-15|B": {
    "etape": "mail1_envoye",
@@ -1792,7 +1795,7 @@
    "stats": {
     "contacts": 1772,
     "delivres": 1342,
-    "ouvertures": 335,
+    "ouvertures": 339,
     "clics": 2,
     "desabos": 14
    }
@@ -1813,7 +1816,7 @@
    "stats": {
     "contacts": 212,
     "delivres": 174,
-    "ouvertures": 28,
+    "ouvertures": 29,
     "clics": 0,
     "desabos": 0
    }
@@ -1834,7 +1837,7 @@
    "stats": {
     "contacts": 1457,
     "delivres": 1173,
-    "ouvertures": 283,
+    "ouvertures": 285,
     "clics": 2,
     "desabos": 7
    }
@@ -1939,7 +1942,7 @@
    "stats": {
     "contacts": 126,
     "delivres": 100,
-    "ouvertures": 27,
+    "ouvertures": 28,
     "clics": 0,
     "desabos": 2
    }
@@ -1960,7 +1963,7 @@
    "stats": {
     "contacts": 237,
     "delivres": 171,
-    "ouvertures": 43,
+    "ouvertures": 44,
     "clics": 0,
     "desabos": 1
    }
@@ -1981,7 +1984,7 @@
    "stats": {
     "contacts": 23,
     "delivres": 20,
-    "ouvertures": 8,
+    "ouvertures": 9,
     "clics": 0,
     "desabos": 1
    }
@@ -1997,7 +2000,15 @@
    "envoi_prevu": "2026-11-30",
    "liste_id": 10663083,
    "titre": "J+7 - Pluies - Côte-d'Or",
-   "objet": "Côte-d'Or : après un mois pluvieux"
+   "objet": "Côte-d'Or : après un mois pluvieux",
+   "envoye_le": "2026-11-30",
+   "stats": {
+    "contacts": 102,
+    "delivres": 87,
+    "ouvertures": 16,
+    "clics": 0,
+    "desabos": 2
+   }
   },
   "15115648": {
    "cle": "39|2026-11-21|B",
@@ -2010,7 +2021,15 @@
    "envoi_prevu": "2026-11-30",
    "liste_id": 10663084,
    "titre": "J+7 - Pluies - Jura",
-   "objet": "Jura : après un mois pluvieux"
+   "objet": "Jura : après un mois pluvieux",
+   "envoye_le": "2026-11-30",
+   "stats": {
+    "contacts": 75,
+    "delivres": 65,
+    "ouvertures": 23,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15115649": {
    "cle": "73|2026-11-22|A",
@@ -2023,7 +2042,15 @@
    "envoi_prevu": "2026-11-30",
    "liste_id": 10663085,
    "titre": "J+7 - Pluies - Savoie",
-   "objet": "Savoie : après les fortes pluies"
+   "objet": "Savoie : après les fortes pluies",
+   "envoye_le": "2026-11-30",
+   "stats": {
+    "contacts": 106,
+    "delivres": 82,
+    "ouvertures": 21,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15117733": {
    "cle": "14|2026-11-25|B",
