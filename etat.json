@@ -78,8 +78,9 @@
    "motif": "mail 1 non envoyé, décision du 07/10/2026"
   },
   "14|2026-11-25|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-01"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-01",
+   "mail1_envoye_le": "2026-12-01"
   },
   "15|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -173,8 +174,9 @@
    "mail2_envoye_le": "2026-10-21"
   },
   "30|2026-11-24|A": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-01"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-01",
+   "mail1_envoye_le": "2026-12-01"
   },
   "33|2026-10-06|A": {
    "etape": "mail2_envoye",
@@ -1795,7 +1797,7 @@
    "stats": {
     "contacts": 1772,
     "delivres": 1342,
-    "ouvertures": 339,
+    "ouvertures": 340,
     "clics": 2,
     "desabos": 14
    }
@@ -1816,7 +1818,7 @@
    "stats": {
     "contacts": 212,
     "delivres": 174,
-    "ouvertures": 29,
+    "ouvertures": 30,
     "clics": 0,
     "desabos": 0
    }
@@ -1837,7 +1839,7 @@
    "stats": {
     "contacts": 1457,
     "delivres": 1173,
-    "ouvertures": 285,
+    "ouvertures": 287,
     "clics": 2,
     "desabos": 7
    }
@@ -1963,7 +1965,7 @@
    "stats": {
     "contacts": 237,
     "delivres": 171,
-    "ouvertures": 44,
+    "ouvertures": 45,
     "clics": 0,
     "desabos": 1
    }
@@ -2005,7 +2007,7 @@
    "stats": {
     "contacts": 102,
     "delivres": 87,
-    "ouvertures": 16,
+    "ouvertures": 17,
     "clics": 0,
     "desabos": 2
    }
@@ -2026,7 +2028,7 @@
    "stats": {
     "contacts": 75,
     "delivres": 65,
-    "ouvertures": 23,
+    "ouvertures": 26,
     "clics": 0,
     "desabos": 0
    }
@@ -2047,7 +2049,7 @@
    "stats": {
     "contacts": 106,
     "delivres": 82,
-    "ouvertures": 21,
+    "ouvertures": 22,
     "clics": 0,
     "desabos": 0
    }
@@ -2063,7 +2065,15 @@
    "envoi_prevu": "2026-12-02",
    "liste_id": 10663495,
    "titre": "J+7 - Pluies - Calvados",
-   "objet": "Calvados : après un mois pluvieux"
+   "objet": "Calvados : après un mois pluvieux",
+   "envoye_le": "2026-12-01",
+   "stats": {
+    "contacts": 104,
+    "delivres": 70,
+    "ouvertures": 19,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15117734": {
    "cle": "30|2026-11-24|A",
@@ -2076,7 +2086,15 @@
    "envoi_prevu": "2026-12-01",
    "liste_id": 10663496,
    "titre": "J+7 - Pluies - Gard",
-   "objet": "Gard : après les fortes pluies"
+   "objet": "Gard : après les fortes pluies",
+   "envoye_le": "2026-12-01",
+   "stats": {
+    "contacts": 375,
+    "delivres": 308,
+    "ouvertures": 68,
+    "clics": 0,
+    "desabos": 1
+   }
   }
  },
  "detection_cron": {
