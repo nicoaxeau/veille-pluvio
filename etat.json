@@ -99,6 +99,10 @@
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
+  "18|2026-11-26|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-02"
+  },
   "19|2026-11-17|B": {
    "etape": "mail1_envoye",
    "mail1_monte_le": "2026-11-23",
@@ -130,6 +134,10 @@
    "motif": "moins de 5 contacts"
   },
   "23|2026-11-22|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-23|B": {
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
@@ -211,6 +219,10 @@
    "etape": "mail1_envoye",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
+  },
+  "46|2026-11-26|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-02"
   },
   "50|2026-10-23|B": {
    "etape": "mail2_envoye",
@@ -2095,6 +2107,32 @@
     "clics": 0,
     "desabos": 1
    }
+  },
+  "15120196": {
+   "cle": "18|2026-11-26|B",
+   "dept": "18",
+   "nom_dept": "Cher",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "mail1",
+   "monte_le": "2026-12-02",
+   "envoi_prevu": "2026-12-03",
+   "liste_id": 10664021,
+   "titre": "J+7 - Pluies - Cher",
+   "objet": "Cher : après un mois pluvieux"
+  },
+  "15120197": {
+   "cle": "46|2026-11-26|B",
+   "dept": "46",
+   "nom_dept": "Lot",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "mail1",
+   "monte_le": "2026-12-02",
+   "envoi_prevu": "2026-12-03",
+   "liste_id": 10664022,
+   "titre": "J+7 - Pluies - Lot",
+   "objet": "Lot : après un mois pluvieux"
   }
  },
  "detection_cron": {
