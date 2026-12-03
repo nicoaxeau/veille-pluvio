@@ -100,8 +100,9 @@
    "mail1_envoye_le": "2026-11-23"
   },
   "18|2026-11-26|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-02"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-02",
+   "mail1_envoye_le": "2026-12-03"
   },
   "19|2026-11-17|B": {
    "etape": "mail1_envoye",
@@ -221,8 +222,9 @@
    "mail1_envoye_le": "2026-11-24"
   },
   "46|2026-11-26|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-02"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-02",
+   "mail1_envoye_le": "2026-12-03"
   },
   "50|2026-10-23|B": {
    "etape": "mail2_envoye",
@@ -2082,7 +2084,7 @@
    "stats": {
     "contacts": 104,
     "delivres": 70,
-    "ouvertures": 19,
+    "ouvertures": 20,
     "clics": 0,
     "desabos": 0
    }
@@ -2103,7 +2105,7 @@
    "stats": {
     "contacts": 375,
     "delivres": 308,
-    "ouvertures": 68,
+    "ouvertures": 74,
     "clics": 0,
     "desabos": 1
    }
@@ -2119,7 +2121,15 @@
    "envoi_prevu": "2026-12-03",
    "liste_id": 10664021,
    "titre": "J+7 - Pluies - Cher",
-   "objet": "Cher : après un mois pluvieux"
+   "objet": "Cher : après un mois pluvieux",
+   "envoye_le": "2026-12-03",
+   "stats": {
+    "contacts": 33,
+    "delivres": 31,
+    "ouvertures": 4,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15120197": {
    "cle": "46|2026-11-26|B",
@@ -2132,7 +2142,15 @@
    "envoi_prevu": "2026-12-03",
    "liste_id": 10664022,
    "titre": "J+7 - Pluies - Lot",
-   "objet": "Lot : après un mois pluvieux"
+   "objet": "Lot : après un mois pluvieux",
+   "envoye_le": "2026-12-03",
+   "stats": {
+    "contacts": 29,
+    "delivres": 25,
+    "ouvertures": 3,
+    "clics": 0,
+    "desabos": 0
+   }
   }
  },
  "detection_cron": {
