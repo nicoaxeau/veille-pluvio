@@ -43,11 +43,19 @@
    "mail1_envoye_le": "2026-10-14",
    "mail2_envoye_le": "2026-10-28"
   },
+  "05|2026-11-27|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-03"
+  },
   "06|2026-10-07|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-13",
    "mail1_envoye_le": "2026-10-14",
    "mail2_envoye_le": "2026-10-28"
+  },
+  "06|2026-11-27|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-03"
   },
   "07|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -87,6 +95,10 @@
    "mail1_monte_le": "2026-10-13",
    "mail1_envoye_le": "2026-10-14",
    "mail2_envoye_le": "2026-10-28"
+  },
+  "15|2026-11-27|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-03"
   },
   "16|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -139,6 +151,10 @@
    "motif": "moins de 5 contacts"
   },
   "23|2026-11-23|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-24|B": {
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
@@ -204,6 +220,10 @@
    "mail1_monte_le": "2026-10-13",
    "mail1_envoye_le": "2026-10-14",
    "mail2_envoye_le": "2026-10-28"
+  },
+  "38|2026-11-27|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-03"
   },
   "39|2026-11-21|B": {
    "etape": "mail1_envoye",
@@ -2151,6 +2171,58 @@
     "clics": 0,
     "desabos": 0
    }
+  },
+  "15122292": {
+   "cle": "05|2026-11-27|B",
+   "dept": "05",
+   "nom_dept": "Hautes-Alpes",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail1",
+   "monte_le": "2026-12-03",
+   "envoi_prevu": "2026-12-04",
+   "liste_id": 10664442,
+   "titre": "J+7 - Pluies - Hautes-Alpes",
+   "objet": "Hautes-Alpes : après un mois pluvieux"
+  },
+  "15122293": {
+   "cle": "06|2026-11-27|B",
+   "dept": "06",
+   "nom_dept": "Alpes-Maritimes",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail1",
+   "monte_le": "2026-12-03",
+   "envoi_prevu": "2026-12-04",
+   "liste_id": 10664444,
+   "titre": "J+7 - Pluies - Alpes-Maritimes",
+   "objet": "Alpes-Maritimes : après un mois pluvieux"
+  },
+  "15122296": {
+   "cle": "15|2026-11-27|B",
+   "dept": "15",
+   "nom_dept": "Cantal",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail1",
+   "monte_le": "2026-12-03",
+   "envoi_prevu": "2026-12-04",
+   "liste_id": 10664446,
+   "titre": "J+7 - Pluies - Cantal",
+   "objet": "Cantal : après un mois pluvieux"
+  },
+  "15122298": {
+   "cle": "38|2026-11-27|B",
+   "dept": "38",
+   "nom_dept": "Isère",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail1",
+   "monte_le": "2026-12-03",
+   "envoi_prevu": "2026-12-04",
+   "liste_id": 10664447,
+   "titre": "J+7 - Pluies - Isère",
+   "objet": "Isère : après un mois pluvieux"
   }
  },
  "detection_cron": {
