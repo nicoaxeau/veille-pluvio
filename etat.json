@@ -158,6 +158,10 @@
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
+  "23|2026-11-25|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
   "24|2026-10-06|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-08",
