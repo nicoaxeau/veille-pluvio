@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-04T17:56:22+00:00",
+ "maj": "2026-12-05T17:57:13+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -2408,6 +2408,13 @@
    "dept": "Creuse",
    "serie": "B",
    "episode": "2026-11-25",
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-26|B": {
+   "dept": "Creuse",
+   "serie": "B",
+   "episode": "2026-11-26",
    "etape": "a_monter"
   },
   "24|2026-10-06|A": {
@@ -2565,6 +2572,12 @@
    "serie": "B",
    "episode": "2026-11-17",
    "etape": "mail2_a_venir"
+  },
+  "72|2026-12-03|B": {
+   "dept": "Sarthe",
+   "serie": "B",
+   "episode": "2026-12-03",
+   "etape": "a_venir"
   },
   "73|2026-09-08|A": {
    "dept": "Savoie",
