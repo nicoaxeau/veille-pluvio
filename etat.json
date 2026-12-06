@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-05T17:57:13+00:00",
+ "maj": "2026-12-06T17:51:23+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -2419,6 +2419,13 @@
    "dept": "Creuse",
    "serie": "B",
    "episode": "2026-11-26",
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-27|B": {
+   "dept": "Creuse",
+   "serie": "B",
+   "episode": "2026-11-27",
    "etape": "a_monter"
   },
   "24|2026-10-06|A": {
@@ -2467,7 +2474,7 @@
    "dept": "Gironde",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "a_venir"
+   "etape": "a_monter"
   },
   "34|2026-09-30|A": {
    "dept": "Hérault",
@@ -2551,7 +2558,7 @@
    "dept": "Nièvre",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "a_venir"
+   "etape": "a_monter"
   },
   "62|2026-11-17|A": {
    "dept": "Pas-de-Calais",
