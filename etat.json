@@ -16,7 +16,7 @@
  },
  "sequences": {
   "01|2026-11-16|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -27,7 +27,7 @@
    "mail2_envoye_le": "2026-11-16"
   },
   "03|2026-11-16|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -107,7 +107,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "17|2026-11-16|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -166,6 +166,10 @@
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
+  "23|2026-11-27|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
   "24|2026-10-06|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-08",
@@ -216,6 +220,10 @@
    "mail1_monte_le": "2026-10-08",
    "mail1_envoye_le": "2026-10-13",
    "mail2_envoye_le": "2026-10-27"
+  },
+  "33|2026-11-29|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-06"
   },
   "34|2026-09-30|A": {
    "etape": "mail2_envoye",
@@ -273,7 +281,7 @@
    "mail2_envoye_le": "2026-11-17"
   },
   "53|2026-11-16|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -284,9 +292,13 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "56|2026-11-16|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
+  },
+  "58|2026-11-29|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-06"
   },
   "62|2026-11-17|A": {
    "etape": "mail1_envoye",
@@ -314,7 +326,7 @@
    "mail1_envoye_le": "2026-11-30"
   },
   "74|2026-11-15|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -325,7 +337,7 @@
    "mail2_envoye_le": "2026-11-16"
   },
   "79|2026-11-16|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-22",
    "mail1_envoye_le": "2026-11-23"
   },
@@ -2231,6 +2243,123 @@
    "liste_id": 10664447,
    "titre": "J+7 - Pluies - Isère",
    "objet": "Isère : après un mois pluvieux"
+  },
+  "15127548": {
+   "cle": "33|2026-11-29|B",
+   "dept": "33",
+   "nom_dept": "Gironde",
+   "serie": "B",
+   "episode": "2026-11-29",
+   "etape": "mail1",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10665118,
+   "titre": "J+7 - Pluies - Gironde",
+   "objet": "Gironde : après un mois pluvieux"
+  },
+  "15127549": {
+   "cle": "58|2026-11-29|B",
+   "dept": "58",
+   "nom_dept": "Nièvre",
+   "serie": "B",
+   "episode": "2026-11-29",
+   "etape": "mail1",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10665119,
+   "titre": "J+7 - Pluies - Nièvre",
+   "objet": "Nièvre : après un mois pluvieux"
+  },
+  "15127550": {
+   "cle": "01|2026-11-16|B",
+   "dept": "01",
+   "nom_dept": "Ain",
+   "serie": "B",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660875,
+   "titre": "J+21 - Pluies - Ain",
+   "objet": "Ain : rien n'est apparu ? 💧"
+  },
+  "15127551": {
+   "cle": "03|2026-11-16|B",
+   "dept": "03",
+   "nom_dept": "Allier",
+   "serie": "B",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660876,
+   "titre": "J+21 - Pluies - Allier",
+   "objet": "Allier : rien n'est apparu ? 💧"
+  },
+  "15127552": {
+   "cle": "17|2026-11-16|A",
+   "dept": "17",
+   "nom_dept": "Charente-Maritime",
+   "serie": "A",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660877,
+   "titre": "J+21 - Pluies - Charente-Maritime",
+   "objet": "Charente-Maritime : rien n'est apparu ? 💧"
+  },
+  "15127553": {
+   "cle": "53|2026-11-16|A",
+   "dept": "53",
+   "nom_dept": "Mayenne",
+   "serie": "A",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660879,
+   "titre": "J+21 - Pluies - Mayenne",
+   "objet": "Mayenne : rien n'est apparu ? 💧"
+  },
+  "15127554": {
+   "cle": "56|2026-11-16|A",
+   "dept": "56",
+   "nom_dept": "Morbihan",
+   "serie": "A",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660880,
+   "titre": "J+21 - Pluies - Morbihan",
+   "objet": "Morbihan : rien n'est apparu ? 💧"
+  },
+  "15127555": {
+   "cle": "74|2026-11-15|B",
+   "dept": "74",
+   "nom_dept": "Haute-Savoie",
+   "serie": "B",
+   "episode": "2026-11-15",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660881,
+   "titre": "J+21 - Pluies - Haute-Savoie",
+   "objet": "Haute-Savoie : rien n'est apparu ? 💧"
+  },
+  "15127557": {
+   "cle": "79|2026-11-16|A",
+   "dept": "79",
+   "nom_dept": "Deux-Sèvres",
+   "serie": "A",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-06",
+   "envoi_prevu": "2026-12-07",
+   "liste_id": 10660882,
+   "titre": "J+21 - Pluies - Deux-Sèvres",
+   "objet": "Deux-Sèvres : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
