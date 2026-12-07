@@ -16,9 +16,10 @@
  },
  "sequences": {
   "01|2026-11-16|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "02|2026-10-24|A": {
    "etape": "mail2_envoye",
@@ -27,9 +28,10 @@
    "mail2_envoye_le": "2026-11-16"
   },
   "03|2026-11-16|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "04|2026-10-20|A": {
    "etape": "mail2_envoye",
@@ -54,8 +56,9 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "06|2026-11-27|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-03"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-03",
+   "mail1_envoye_le": "2026-12-07"
   },
   "07|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -97,8 +100,9 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "15|2026-11-27|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-03"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-03",
+   "mail1_envoye_le": "2026-12-07"
   },
   "16|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -107,9 +111,10 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "17|2026-11-16|A": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "18|2026-11-26|B": {
    "etape": "mail1_envoye",
@@ -222,8 +227,9 @@
    "mail2_envoye_le": "2026-10-27"
   },
   "33|2026-11-29|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-06"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-06",
+   "mail1_envoye_le": "2026-12-07"
   },
   "34|2026-09-30|A": {
    "etape": "mail2_envoye",
@@ -238,8 +244,9 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "38|2026-11-27|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-03"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-03",
+   "mail1_envoye_le": "2026-12-07"
   },
   "39|2026-11-21|B": {
    "etape": "mail1_envoye",
@@ -281,9 +288,10 @@
    "mail2_envoye_le": "2026-11-17"
   },
   "53|2026-11-16|A": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "55|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -292,13 +300,15 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "56|2026-11-16|A": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "58|2026-11-29|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-06"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-06",
+   "mail1_envoye_le": "2026-12-07"
   },
   "62|2026-11-17|A": {
    "etape": "mail1_envoye",
@@ -326,9 +336,10 @@
    "mail1_envoye_le": "2026-11-30"
   },
   "74|2026-11-15|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "76|2026-10-24|A": {
    "etape": "mail2_envoye",
@@ -337,9 +348,10 @@
    "mail2_envoye_le": "2026-11-16"
   },
   "79|2026-11-16|A": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-22",
-   "mail1_envoye_le": "2026-11-23"
+   "mail1_envoye_le": "2026-11-23",
+   "mail2_envoye_le": "2026-12-07"
   },
   "80|2026-11-19|B": {
    "etape": "mail1_envoye",
@@ -2124,7 +2136,7 @@
    "stats": {
     "contacts": 104,
     "delivres": 70,
-    "ouvertures": 20,
+    "ouvertures": 21,
     "clics": 0,
     "desabos": 0
    }
@@ -2145,7 +2157,7 @@
    "stats": {
     "contacts": 375,
     "delivres": 308,
-    "ouvertures": 79,
+    "ouvertures": 81,
     "clics": 0,
     "desabos": 1
    }
@@ -2216,7 +2228,15 @@
    "envoi_prevu": "2026-12-04",
    "liste_id": 10664444,
    "titre": "J+7 - Pluies - Alpes-Maritimes",
-   "objet": "Alpes-Maritimes : après un mois pluvieux"
+   "objet": "Alpes-Maritimes : après un mois pluvieux",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 531,
+    "delivres": 445,
+    "ouvertures": 124,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15122296": {
    "cle": "15|2026-11-27|B",
@@ -2229,7 +2249,15 @@
    "envoi_prevu": "2026-12-04",
    "liste_id": 10664446,
    "titre": "J+7 - Pluies - Cantal",
-   "objet": "Cantal : après un mois pluvieux"
+   "objet": "Cantal : après un mois pluvieux",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 15,
+    "delivres": 14,
+    "ouvertures": 3,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15122298": {
    "cle": "38|2026-11-27|B",
@@ -2242,7 +2270,15 @@
    "envoi_prevu": "2026-12-04",
    "liste_id": 10664447,
    "titre": "J+7 - Pluies - Isère",
-   "objet": "Isère : après un mois pluvieux"
+   "objet": "Isère : après un mois pluvieux",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 470,
+    "delivres": 404,
+    "ouvertures": 62,
+    "clics": 0,
+    "desabos": 4
+   }
   },
   "15127548": {
    "cle": "33|2026-11-29|B",
@@ -2255,7 +2291,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10665118,
    "titre": "J+7 - Pluies - Gironde",
-   "objet": "Gironde : après un mois pluvieux"
+   "objet": "Gironde : après un mois pluvieux",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 1308,
+    "delivres": 1027,
+    "ouvertures": 247,
+    "clics": 0,
+    "desabos": 4
+   }
   },
   "15127549": {
    "cle": "58|2026-11-29|B",
@@ -2268,7 +2312,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10665119,
    "titre": "J+7 - Pluies - Nièvre",
-   "objet": "Nièvre : après un mois pluvieux"
+   "objet": "Nièvre : après un mois pluvieux",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 21,
+    "delivres": 16,
+    "ouvertures": 2,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15127550": {
    "cle": "01|2026-11-16|B",
@@ -2281,7 +2333,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660875,
    "titre": "J+21 - Pluies - Ain",
-   "objet": "Ain : rien n'est apparu ? 💧"
+   "objet": "Ain : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 251,
+    "delivres": 196,
+    "ouvertures": 36,
+    "clics": 0,
+    "desabos": 1
+   }
   },
   "15127551": {
    "cle": "03|2026-11-16|B",
@@ -2294,7 +2354,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660876,
    "titre": "J+21 - Pluies - Allier",
-   "objet": "Allier : rien n'est apparu ? 💧"
+   "objet": "Allier : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 59,
+    "delivres": 51,
+    "ouvertures": 12,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15127552": {
    "cle": "17|2026-11-16|A",
@@ -2307,7 +2375,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660877,
    "titre": "J+21 - Pluies - Charente-Maritime",
-   "objet": "Charente-Maritime : rien n'est apparu ? 💧"
+   "objet": "Charente-Maritime : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 152,
+    "delivres": 122,
+    "ouvertures": 29,
+    "clics": 0,
+    "desabos": 2
+   }
   },
   "15127553": {
    "cle": "53|2026-11-16|A",
@@ -2320,7 +2396,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660879,
    "titre": "J+21 - Pluies - Mayenne",
-   "objet": "Mayenne : rien n'est apparu ? 💧"
+   "objet": "Mayenne : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 17,
+    "delivres": 15,
+    "ouvertures": 1,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15127554": {
    "cle": "56|2026-11-16|A",
@@ -2333,7 +2417,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660880,
    "titre": "J+21 - Pluies - Morbihan",
-   "objet": "Morbihan : rien n'est apparu ? 💧"
+   "objet": "Morbihan : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 106,
+    "delivres": 88,
+    "ouvertures": 23,
+    "clics": 0,
+    "desabos": 1
+   }
   },
   "15127555": {
    "cle": "74|2026-11-15|B",
@@ -2346,7 +2438,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660881,
    "titre": "J+21 - Pluies - Haute-Savoie",
-   "objet": "Haute-Savoie : rien n'est apparu ? 💧"
+   "objet": "Haute-Savoie : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 182,
+    "delivres": 115,
+    "ouvertures": 29,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15127557": {
    "cle": "79|2026-11-16|A",
@@ -2359,7 +2459,15 @@
    "envoi_prevu": "2026-12-07",
    "liste_id": 10660882,
    "titre": "J+21 - Pluies - Deux-Sèvres",
-   "objet": "Deux-Sèvres : rien n'est apparu ? 💧"
+   "objet": "Deux-Sèvres : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-07",
+   "stats": {
+    "contacts": 94,
+    "delivres": 86,
+    "ouvertures": 10,
+    "clics": 1,
+    "desabos": 1
+   }
   }
  },
  "detection_cron": {
