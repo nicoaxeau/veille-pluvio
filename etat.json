@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-06T17:51:23+00:00",
+ "maj": "2026-12-07T22:48:46+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -2367,7 +2367,7 @@
    "dept": "Ain",
    "serie": "B",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "02|2026-10-24|A": {
    "dept": "Aisne",
@@ -2379,7 +2379,7 @@
    "dept": "Allier",
    "serie": "B",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "04|2026-10-20|A": {
    "dept": "Alpes-de-Haute-Provence",
@@ -2470,7 +2470,7 @@
    "dept": "Charente-Maritime",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "18|2026-11-26|B": {
    "dept": "Cher",
@@ -2555,6 +2555,13 @@
    "dept": "Creuse",
    "serie": "B",
    "episode": "2026-11-27",
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-28|B": {
+   "dept": "Creuse",
+   "serie": "B",
+   "episode": "2026-11-28",
    "etape": "a_monter"
   },
   "24|2026-10-06|A": {
@@ -2603,7 +2610,7 @@
    "dept": "Gironde",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "a_monter"
+   "etape": "attente_envoi_mail1"
   },
   "34|2026-09-30|A": {
    "dept": "Hérault",
@@ -2669,7 +2676,7 @@
    "dept": "Mayenne",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "55|2026-10-07|A": {
    "dept": "Meuse",
@@ -2681,13 +2688,13 @@
    "dept": "Morbihan",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "58|2026-11-29|B": {
    "dept": "Nièvre",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "a_monter"
+   "etape": "attente_envoi_mail1"
   },
   "62|2026-11-17|A": {
    "dept": "Pas-de-Calais",
@@ -2736,7 +2743,7 @@
    "dept": "Haute-Savoie",
    "serie": "B",
    "episode": "2026-11-15",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "76|2026-10-24|A": {
    "dept": "Seine-Maritime",
@@ -2748,7 +2755,7 @@
    "dept": "Deux-Sèvres",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "80|2026-11-19|B": {
    "dept": "Somme",
