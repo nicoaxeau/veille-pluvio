@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-07T22:48:46+00:00",
+ "maj": "2026-12-08T21:21:50+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -2583,7 +2583,7 @@
    "dept": "Ain",
    "serie": "B",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "02|2026-10-24|A": {
    "dept": "Aisne",
@@ -2595,7 +2595,7 @@
    "dept": "Allier",
    "serie": "B",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "04|2026-10-20|A": {
    "dept": "Alpes-de-Haute-Provence",
@@ -2625,7 +2625,7 @@
    "dept": "Alpes-Maritimes",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "07|2026-10-07|A": {
    "dept": "Ardèche",
@@ -2674,7 +2674,7 @@
    "dept": "Cantal",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "16|2026-10-07|A": {
    "dept": "Charente",
@@ -2686,7 +2686,7 @@
    "dept": "Charente-Maritime",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "18|2026-11-26|B": {
    "dept": "Cher",
@@ -2698,7 +2698,7 @@
    "dept": "Corrèze",
    "serie": "B",
    "episode": "2026-11-17",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "21|2026-11-21|B": {
    "dept": "Côte-d'Or",
@@ -2778,6 +2778,13 @@
    "dept": "Creuse",
    "serie": "B",
    "episode": "2026-11-28",
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-29|B": {
+   "dept": "Creuse",
+   "serie": "B",
+   "episode": "2026-11-29",
    "etape": "a_monter"
   },
   "24|2026-10-06|A": {
@@ -2826,7 +2833,7 @@
    "dept": "Gironde",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "34|2026-09-30|A": {
    "dept": "Hérault",
@@ -2844,7 +2851,7 @@
    "dept": "Isère",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "39|2026-11-21|B": {
    "dept": "Jura",
@@ -2862,7 +2869,7 @@
    "dept": "Loire-Atlantique",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "46|2026-11-26|B": {
    "dept": "Lot",
@@ -2892,7 +2899,7 @@
    "dept": "Mayenne",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "55|2026-10-07|A": {
    "dept": "Meuse",
@@ -2904,37 +2911,37 @@
    "dept": "Morbihan",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "58|2026-11-29|B": {
    "dept": "Nièvre",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "62|2026-11-17|A": {
    "dept": "Pas-de-Calais",
    "serie": "A",
    "episode": "2026-11-17",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "69|2026-11-17|B": {
    "dept": "Rhône",
    "serie": "B",
    "episode": "2026-11-17",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "70|2026-11-18|B": {
    "dept": "Haute-Saône",
    "serie": "B",
    "episode": "2026-11-18",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "71|2026-11-17|B": {
    "dept": "Saône-et-Loire",
    "serie": "B",
    "episode": "2026-11-17",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "72|2026-12-03|B": {
    "dept": "Sarthe",
@@ -2959,7 +2966,7 @@
    "dept": "Haute-Savoie",
    "serie": "B",
    "episode": "2026-11-15",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "76|2026-10-24|A": {
    "dept": "Seine-Maritime",
@@ -2971,7 +2978,7 @@
    "dept": "Deux-Sèvres",
    "serie": "A",
    "episode": "2026-11-16",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "80|2026-11-19|B": {
    "dept": "Somme",
@@ -2983,7 +2990,7 @@
    "dept": "Tarn-et-Garonne",
    "serie": "A",
    "episode": "2026-11-17",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "83|2026-10-07|A": {
    "dept": "Var",
@@ -3019,7 +3026,7 @@
    "dept": "Territoire de Belfort",
    "serie": "B",
    "episode": "2026-11-18",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "94|2026-11-19|B": {
    "dept": "Val-de-Marne",
