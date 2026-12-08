@@ -122,7 +122,7 @@
    "mail1_envoye_le": "2026-12-03"
   },
   "19|2026-11-17|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
@@ -172,6 +172,10 @@
    "motif": "moins de 5 contacts"
   },
   "23|2026-11-27|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
+  "23|2026-11-28|B": {
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
@@ -260,7 +264,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "44|2026-11-16|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
@@ -311,22 +315,22 @@
    "mail1_envoye_le": "2026-12-07"
   },
   "62|2026-11-17|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
   "69|2026-11-17|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
   "70|2026-11-18|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-24",
    "mail1_envoye_le": "2026-11-25"
   },
   "71|2026-11-17|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
@@ -359,7 +363,7 @@
    "mail1_envoye_le": "2026-11-26"
   },
   "82|2026-11-17|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24"
   },
@@ -393,7 +397,7 @@
    "mail1_envoye_le": "2026-11-27"
   },
   "90|2026-11-18|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-24",
    "mail1_envoye_le": "2026-11-25"
   },
@@ -2468,6 +2472,110 @@
     "clics": 1,
     "desabos": 1
    }
+  },
+  "15129598": {
+   "cle": "19|2026-11-17|B",
+   "dept": "19",
+   "nom_dept": "Corrèze",
+   "serie": "B",
+   "episode": "2026-11-17",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661285,
+   "titre": "J+21 - Pluies - Corrèze",
+   "objet": "Corrèze : rien n'est apparu ? 💧"
+  },
+  "15129599": {
+   "cle": "44|2026-11-16|A",
+   "dept": "44",
+   "nom_dept": "Loire-Atlantique",
+   "serie": "A",
+   "episode": "2026-11-16",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661286,
+   "titre": "J+21 - Pluies - Loire-Atlantique",
+   "objet": "Loire-Atlantique : rien n'est apparu ? 💧"
+  },
+  "15129600": {
+   "cle": "62|2026-11-17|A",
+   "dept": "62",
+   "nom_dept": "Pas-de-Calais",
+   "serie": "A",
+   "episode": "2026-11-17",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661287,
+   "titre": "J+21 - Pluies - Pas-de-Calais",
+   "objet": "Pas-de-Calais : rien n'est apparu ? 💧"
+  },
+  "15129601": {
+   "cle": "69|2026-11-17|B",
+   "dept": "69",
+   "nom_dept": "Rhône",
+   "serie": "B",
+   "episode": "2026-11-17",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661288,
+   "titre": "J+21 - Pluies - Rhône",
+   "objet": "Rhône : rien n'est apparu ? 💧"
+  },
+  "15129602": {
+   "cle": "70|2026-11-18|B",
+   "dept": "70",
+   "nom_dept": "Haute-Saône",
+   "serie": "B",
+   "episode": "2026-11-18",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-09",
+   "liste_id": 10661717,
+   "titre": "J+21 - Pluies - Haute-Saône",
+   "objet": "Haute-Saône : rien n'est apparu ? 💧"
+  },
+  "15129603": {
+   "cle": "71|2026-11-17|B",
+   "dept": "71",
+   "nom_dept": "Saône-et-Loire",
+   "serie": "B",
+   "episode": "2026-11-17",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661289,
+   "titre": "J+21 - Pluies - Saône-et-Loire",
+   "objet": "Saône-et-Loire : rien n'est apparu ? 💧"
+  },
+  "15129604": {
+   "cle": "82|2026-11-17|A",
+   "dept": "82",
+   "nom_dept": "Tarn-et-Garonne",
+   "serie": "A",
+   "episode": "2026-11-17",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-08",
+   "liste_id": 10661290,
+   "titre": "J+21 - Pluies - Tarn-et-Garonne",
+   "objet": "Tarn-et-Garonne : rien n'est apparu ? 💧"
+  },
+  "15129605": {
+   "cle": "90|2026-11-18|B",
+   "dept": "90",
+   "nom_dept": "Territoire de Belfort",
+   "serie": "B",
+   "episode": "2026-11-18",
+   "etape": "mail2",
+   "monte_le": "2026-12-08",
+   "envoi_prevu": "2026-12-09",
+   "liste_id": 10661718,
+   "titre": "J+21 - Pluies - Territoire de Belfort",
+   "objet": "Territoire de Belfort : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {

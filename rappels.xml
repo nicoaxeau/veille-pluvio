@@ -4,13 +4,69 @@
   <title>Veille pluviometrique Ax'eau : brouillons a envoyer</title>
   <link>https://nicoaxeau.github.io/veille-pluvio/</link>
   <description>Un element par brouillon pret et pas encore envoye.</description>
-  <lastBuildDate>Mon, 07 Dec 2026 23:51:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:49:22 +0000</lastBuildDate>
   <item>
     <title>À envoyer le 04/12/2026 : mail 1 Hautes-Alpes</title>
     <link>https://app.mailjet.com/campaigns/draft/15122292/edit</link>
     <guid isPermaLink="false">brouillon-15122292</guid>
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
     <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-04</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Corrèze</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129598/edit</link>
+    <guid isPermaLink="false">brouillon-15129598</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Loire-Atlantique</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129599/edit</link>
+    <guid isPermaLink="false">brouillon-15129599</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Pas-de-Calais</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129600/edit</link>
+    <guid isPermaLink="false">brouillon-15129600</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Rhône</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129601/edit</link>
+    <guid isPermaLink="false">brouillon-15129601</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Saône-et-Loire</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129603/edit</link>
+    <guid isPermaLink="false">brouillon-15129603</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 08/12/2026 : mail 2 Tarn-et-Garonne</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129604/edit</link>
+    <guid isPermaLink="false">brouillon-15129604</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-08</description>
+  </item>
+  <item>
+    <title>À envoyer le 09/12/2026 : mail 2 Haute-Saône</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129602/edit</link>
+    <guid isPermaLink="false">brouillon-15129602</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-09</description>
+  </item>
+  <item>
+    <title>À envoyer le 09/12/2026 : mail 2 Territoire de Belfort</title>
+    <link>https://app.mailjet.com/campaigns/draft/15129605/edit</link>
+    <guid isPermaLink="false">brouillon-15129605</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-09</description>
   </item>
 </channel>
 </rss>
