@@ -185,6 +185,10 @@
    "etape": "abandonne",
    "motif": "moins de 5 contacts"
   },
+  "23|2026-11-30|B": {
+   "etape": "abandonne",
+   "motif": "moins de 5 contacts"
+  },
   "24|2026-10-06|A": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-10-08",
@@ -345,6 +349,10 @@
    "mail1_envoye_le": "2026-11-24",
    "mail2_envoye_le": "2026-12-08"
   },
+  "72|2026-12-03|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-10"
+  },
   "73|2026-11-22|A": {
    "etape": "mail1_envoye",
    "mail1_monte_le": "2026-11-29",
@@ -369,7 +377,7 @@
    "mail2_envoye_le": "2026-12-07"
   },
   "80|2026-11-19|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-25",
    "mail1_envoye_le": "2026-11-26"
   },
@@ -404,7 +412,7 @@
    "mail2_envoye_le": "2026-10-21"
   },
   "87|2026-11-20|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-26",
    "mail1_envoye_le": "2026-11-27"
   },
@@ -415,7 +423,7 @@
    "mail2_envoye_le": "2026-12-08"
   },
   "94|2026-11-19|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-11-25",
    "mail1_envoye_le": "2026-11-26"
   }
@@ -2661,6 +2669,58 @@
     "clics": 0,
     "desabos": 0
    }
+  },
+  "15133186": {
+   "cle": "72|2026-12-03|B",
+   "dept": "72",
+   "nom_dept": "Sarthe",
+   "serie": "B",
+   "episode": "2026-12-03",
+   "etape": "mail1",
+   "monte_le": "2026-12-10",
+   "envoi_prevu": "2026-12-10",
+   "liste_id": 10666099,
+   "titre": "J+7 - Pluies - Sarthe",
+   "objet": "Sarthe : après un mois pluvieux"
+  },
+  "15133187": {
+   "cle": "80|2026-11-19|B",
+   "dept": "80",
+   "nom_dept": "Somme",
+   "serie": "B",
+   "episode": "2026-11-19",
+   "etape": "mail2",
+   "monte_le": "2026-12-10",
+   "envoi_prevu": "2026-12-10",
+   "liste_id": 10662054,
+   "titre": "J+21 - Pluies - Somme",
+   "objet": "Somme : rien n'est apparu ? 💧"
+  },
+  "15133188": {
+   "cle": "87|2026-11-20|B",
+   "dept": "87",
+   "nom_dept": "Haute-Vienne",
+   "serie": "B",
+   "episode": "2026-11-20",
+   "etape": "mail2",
+   "monte_le": "2026-12-10",
+   "envoi_prevu": "2026-12-11",
+   "liste_id": 10662410,
+   "titre": "J+21 - Pluies - Haute-Vienne",
+   "objet": "Haute-Vienne : rien n'est apparu ? 💧"
+  },
+  "15133189": {
+   "cle": "94|2026-11-19|B",
+   "dept": "94",
+   "nom_dept": "Val-de-Marne",
+   "serie": "B",
+   "episode": "2026-11-19",
+   "etape": "mail2",
+   "monte_le": "2026-12-10",
+   "envoi_prevu": "2026-12-10",
+   "liste_id": 10662055,
+   "titre": "J+21 - Pluies - Val-de-Marne",
+   "objet": "Val-de-Marne : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
