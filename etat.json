@@ -350,8 +350,9 @@
    "mail2_envoye_le": "2026-12-08"
   },
   "72|2026-12-03|B": {
-   "etape": "mail1_monte",
-   "mail1_monte_le": "2026-12-10"
+   "etape": "mail1_envoye",
+   "mail1_monte_le": "2026-12-10",
+   "mail1_envoye_le": "2026-12-10"
   },
   "73|2026-11-22|A": {
    "etape": "mail1_envoye",
@@ -377,9 +378,10 @@
    "mail2_envoye_le": "2026-12-07"
   },
   "80|2026-11-19|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-25",
-   "mail1_envoye_le": "2026-11-26"
+   "mail1_envoye_le": "2026-11-26",
+   "mail2_envoye_le": "2026-12-10"
   },
   "82|2026-11-17|A": {
    "etape": "mail2_envoye",
@@ -412,9 +414,10 @@
    "mail2_envoye_le": "2026-10-21"
   },
   "87|2026-11-20|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-26",
-   "mail1_envoye_le": "2026-11-27"
+   "mail1_envoye_le": "2026-11-27",
+   "mail2_envoye_le": "2026-12-10"
   },
   "90|2026-11-18|B": {
    "etape": "mail2_envoye",
@@ -423,9 +426,10 @@
    "mail2_envoye_le": "2026-12-08"
   },
   "94|2026-11-19|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-25",
-   "mail1_envoye_le": "2026-11-26"
+   "mail1_envoye_le": "2026-11-26",
+   "mail2_envoye_le": "2026-12-10"
   }
  },
  "campagnes": {
@@ -2266,7 +2270,7 @@
    "stats": {
     "contacts": 531,
     "delivres": 445,
-    "ouvertures": 132,
+    "ouvertures": 135,
     "clics": 0,
     "desabos": 0
    }
@@ -2329,9 +2333,9 @@
    "stats": {
     "contacts": 1308,
     "delivres": 1025,
-    "ouvertures": 276,
+    "ouvertures": 279,
     "clics": 0,
-    "desabos": 4
+    "desabos": 5
    }
   },
   "15127549": {
@@ -2371,7 +2375,7 @@
    "stats": {
     "contacts": 251,
     "delivres": 196,
-    "ouvertures": 41,
+    "ouvertures": 42,
     "clics": 0,
     "desabos": 1
    }
@@ -2476,7 +2480,7 @@
    "stats": {
     "contacts": 182,
     "delivres": 115,
-    "ouvertures": 31,
+    "ouvertures": 32,
     "clics": 0,
     "desabos": 0
    }
@@ -2539,7 +2543,7 @@
    "stats": {
     "contacts": 1758,
     "delivres": 1329,
-    "ouvertures": 312,
+    "ouvertures": 316,
     "clics": 1,
     "desabos": 6
    }
@@ -2581,9 +2585,9 @@
    "stats": {
     "contacts": 1450,
     "delivres": 1157,
-    "ouvertures": 255,
+    "ouvertures": 261,
     "clics": 1,
-    "desabos": 2
+    "desabos": 4
    }
   },
   "15129602": {
@@ -2681,7 +2685,15 @@
    "envoi_prevu": "2026-12-10",
    "liste_id": 10666099,
    "titre": "J+7 - Pluies - Sarthe",
-   "objet": "Sarthe : après un mois pluvieux"
+   "objet": "Sarthe : après un mois pluvieux",
+   "envoye_le": "2026-12-10",
+   "stats": {
+    "contacts": 45,
+    "delivres": 37,
+    "ouvertures": 7,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15133187": {
    "cle": "80|2026-11-19|B",
@@ -2694,7 +2706,15 @@
    "envoi_prevu": "2026-12-10",
    "liste_id": 10662054,
    "titre": "J+21 - Pluies - Somme",
-   "objet": "Somme : rien n'est apparu ? 💧"
+   "objet": "Somme : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-10",
+   "stats": {
+    "contacts": 124,
+    "delivres": 99,
+    "ouvertures": 22,
+    "clics": 0,
+    "desabos": 1
+   }
   },
   "15133188": {
    "cle": "87|2026-11-20|B",
@@ -2707,7 +2727,15 @@
    "envoi_prevu": "2026-12-11",
    "liste_id": 10662410,
    "titre": "J+21 - Pluies - Haute-Vienne",
-   "objet": "Haute-Vienne : rien n'est apparu ? 💧"
+   "objet": "Haute-Vienne : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-10",
+   "stats": {
+    "contacts": 22,
+    "delivres": 19,
+    "ouvertures": 5,
+    "clics": 0,
+    "desabos": 0
+   }
   },
   "15133189": {
    "cle": "94|2026-11-19|B",
@@ -2720,7 +2748,15 @@
    "envoi_prevu": "2026-12-10",
    "liste_id": 10662055,
    "titre": "J+21 - Pluies - Val-de-Marne",
-   "objet": "Val-de-Marne : rien n'est apparu ? 💧"
+   "objet": "Val-de-Marne : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-10",
+   "stats": {
+    "contacts": 236,
+    "delivres": 166,
+    "ouvertures": 26,
+    "clics": 1,
+    "desabos": 0
+   }
   }
  },
  "detection_cron": {
