@@ -90,7 +90,7 @@
    "motif": "mail 1 non envoyé, décision du 07/10/2026"
   },
   "14|2026-11-25|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-01",
    "mail1_envoye_le": "2026-12-01"
   },
@@ -242,7 +242,7 @@
    "mail2_envoye_le": "2026-10-21"
   },
   "30|2026-11-24|A": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-01",
    "mail1_envoye_le": "2026-12-01"
   },
@@ -2808,6 +2808,32 @@
    "liste_id": 10663085,
    "titre": "J+21 - Pluies - Savoie",
    "objet": "Savoie : rien n'est apparu ? 💧"
+  },
+  "15139795": {
+   "cle": "14|2026-11-25|B",
+   "dept": "14",
+   "nom_dept": "Calvados",
+   "serie": "B",
+   "episode": "2026-11-25",
+   "etape": "mail2",
+   "monte_le": "2026-12-14",
+   "envoi_prevu": "2026-12-15",
+   "liste_id": 10663495,
+   "titre": "J+21 - Pluies - Calvados",
+   "objet": "Calvados : rien n'est apparu ? 💧"
+  },
+  "15139796": {
+   "cle": "30|2026-11-24|A",
+   "dept": "30",
+   "nom_dept": "Gard",
+   "serie": "A",
+   "episode": "2026-11-24",
+   "etape": "mail2",
+   "monte_le": "2026-12-14",
+   "envoi_prevu": "2026-12-15",
+   "liste_id": 10663496,
+   "titre": "J+21 - Pluies - Gard",
+   "objet": "Gard : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
