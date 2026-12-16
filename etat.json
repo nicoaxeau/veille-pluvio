@@ -119,7 +119,7 @@
    "mail2_envoye_le": "2026-12-07"
   },
   "18|2026-11-26|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-02",
    "mail1_envoye_le": "2026-12-03"
   },
@@ -296,7 +296,7 @@
    "mail2_envoye_le": "2026-12-08"
   },
   "46|2026-11-26|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-02",
    "mail1_envoye_le": "2026-12-03"
   },
@@ -2879,6 +2879,32 @@
     "clics": 2,
     "desabos": 1
    }
+  },
+  "15143845": {
+   "cle": "18|2026-11-26|B",
+   "dept": "18",
+   "nom_dept": "Cher",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "mail2",
+   "monte_le": "2026-12-16",
+   "envoi_prevu": "2026-12-17",
+   "liste_id": 10664021,
+   "titre": "J+21 - Pluies - Cher",
+   "objet": "Cher : rien n'est apparu ? 💧"
+  },
+  "15143846": {
+   "cle": "46|2026-11-26|B",
+   "dept": "46",
+   "nom_dept": "Lot",
+   "serie": "B",
+   "episode": "2026-11-26",
+   "etape": "mail2",
+   "monte_le": "2026-12-16",
+   "envoi_prevu": "2026-12-17",
+   "liste_id": 10664022,
+   "titre": "J+21 - Pluies - Lot",
+   "objet": "Lot : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
