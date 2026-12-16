@@ -2560,7 +2560,7 @@
    "stats": {
     "contacts": 1758,
     "delivres": 1329,
-    "ouvertures": 322,
+    "ouvertures": 325,
     "clics": 1,
     "desabos": 6
    }
@@ -2602,7 +2602,7 @@
    "stats": {
     "contacts": 1450,
     "delivres": 1157,
-    "ouvertures": 271,
+    "ouvertures": 273,
     "clics": 1,
     "desabos": 4
    }
@@ -2728,7 +2728,7 @@
    "stats": {
     "contacts": 124,
     "delivres": 99,
-    "ouvertures": 24,
+    "ouvertures": 25,
     "clics": 0,
     "desabos": 1
    }
@@ -2770,7 +2770,7 @@
    "stats": {
     "contacts": 236,
     "delivres": 166,
-    "ouvertures": 30,
+    "ouvertures": 31,
     "clics": 1,
     "desabos": 0
    }
@@ -2791,7 +2791,7 @@
    "stats": {
     "contacts": 100,
     "delivres": 85,
-    "ouvertures": 15,
+    "ouvertures": 16,
     "clics": 0,
     "desabos": 1
    }
@@ -2812,7 +2812,7 @@
    "stats": {
     "contacts": 75,
     "delivres": 65,
-    "ouvertures": 21,
+    "ouvertures": 23,
     "clics": 0,
     "desabos": 0
    }
@@ -2854,7 +2854,7 @@
    "stats": {
     "contacts": 104,
     "delivres": 70,
-    "ouvertures": 17,
+    "ouvertures": 18,
     "clics": 0,
     "desabos": 0
    }
@@ -2875,9 +2875,9 @@
    "stats": {
     "contacts": 374,
     "delivres": 307,
-    "ouvertures": 63,
+    "ouvertures": 69,
     "clics": 2,
-    "desabos": 0
+    "desabos": 1
    }
   }
  },
