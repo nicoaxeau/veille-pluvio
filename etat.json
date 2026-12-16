@@ -209,6 +209,10 @@
    "mail1_envoye_le": "2026-10-13",
    "mail2_envoye_le": "2026-10-27"
   },
+  "24|2026-12-09|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-16"
+  },
   "25|2026-10-27|B": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-02",
@@ -346,6 +350,10 @@
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24",
    "mail2_envoye_le": "2026-12-08"
+  },
+  "64|2026-12-08|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-16"
   },
   "69|2026-11-17|B": {
    "etape": "mail2_envoye",
@@ -2905,6 +2913,32 @@
    "liste_id": 10664022,
    "titre": "J+21 - Pluies - Lot",
    "objet": "Lot : rien n'est apparu ? 💧"
+  },
+  "15145206": {
+   "cle": "24|2026-12-09|B",
+   "dept": "24",
+   "nom_dept": "Dordogne",
+   "serie": "B",
+   "episode": "2026-12-09",
+   "etape": "mail1",
+   "monte_le": "2026-12-16",
+   "envoi_prevu": "2026-12-16",
+   "liste_id": 10668058,
+   "titre": "J+7 - Pluies - Dordogne",
+   "objet": "Dordogne : après un mois pluvieux"
+  },
+  "15145207": {
+   "cle": "64|2026-12-08|B",
+   "dept": "64",
+   "nom_dept": "Pyrénées-Atlantiques",
+   "serie": "B",
+   "episode": "2026-12-08",
+   "etape": "mail1",
+   "monte_le": "2026-12-16",
+   "envoi_prevu": "2026-12-15",
+   "liste_id": 10668059,
+   "titre": "J+7 - Pluies - Pyrénées-Atlantiques",
+   "objet": "Pyrénées-Atlantiques : après un mois pluvieux"
   }
  },
  "detection_cron": {
