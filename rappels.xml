@@ -4,34 +4,6 @@
   <title>Veille pluviometrique Ax'eau : brouillons a envoyer</title>
   <link>https://nicoaxeau.github.io/veille-pluvio/</link>
   <description>Un element par brouillon pret et pas encore envoye.</description>
-  <lastBuildDate>Thu, 17 Dec 2026 15:48:21 +0000</lastBuildDate>
-  <item>
-    <title>À envoyer le 15/12/2026 : mail 1 Pyrénées-Atlantiques</title>
-    <link>https://app.mailjet.com/campaigns/draft/15145207/edit</link>
-    <guid isPermaLink="false">brouillon-15145207</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-15</description>
-  </item>
-  <item>
-    <title>À envoyer le 16/12/2026 : mail 1 Dordogne</title>
-    <link>https://app.mailjet.com/campaigns/draft/15145206/edit</link>
-    <guid isPermaLink="false">brouillon-15145206</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-16</description>
-  </item>
-  <item>
-    <title>À envoyer le 17/12/2026 : mail 2 Cher</title>
-    <link>https://app.mailjet.com/campaigns/draft/15143845/edit</link>
-    <guid isPermaLink="false">brouillon-15143845</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-17</description>
-  </item>
-  <item>
-    <title>À envoyer le 17/12/2026 : mail 2 Lot</title>
-    <link>https://app.mailjet.com/campaigns/draft/15143846/edit</link>
-    <guid isPermaLink="false">brouillon-15143846</guid>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-    <description>Brouillon deja pret dans Mailjet. Il reste a cliquer sur Envoyer. Date : 2026-12-17</description>
-  </item>
+  <lastBuildDate>Thu, 17 Dec 2026 16:37:19 +0000</lastBuildDate>
 </channel>
 </rss>
