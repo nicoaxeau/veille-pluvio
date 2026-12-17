@@ -448,6 +448,10 @@
    "mail1_envoye_le": "2026-11-27",
    "mail2_envoye_le": "2026-12-10"
   },
+  "89|2026-12-11|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-17"
+  },
   "90|2026-11-18|B": {
    "etape": "mail2_envoye",
    "mail1_monte_le": "2026-11-24",
@@ -2975,6 +2979,19 @@
     "clics": 0,
     "desabos": 5
    }
+  },
+  "15146821": {
+   "cle": "89|2026-12-11|B",
+   "dept": "89",
+   "nom_dept": "Yonne",
+   "serie": "B",
+   "episode": "2026-12-11",
+   "etape": "mail1",
+   "monte_le": "2026-12-17",
+   "envoi_prevu": "2026-12-18",
+   "liste_id": 10668357,
+   "titre": "J+7 - Pluies - Yonne",
+   "objet": "Yonne : après un mois pluvieux"
   }
  },
  "detection_cron": {
