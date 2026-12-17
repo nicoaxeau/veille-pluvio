@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-16T19:26:39+00:00",
+ "maj": "2026-12-17T15:48:21+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -3189,13 +3189,13 @@
    "dept": "Dordogne",
    "serie": "B",
    "episode": "2026-12-09",
-   "etape": "a_monter"
+   "etape": "attente_envoi_mail1"
   },
   "25|2026-10-27|B": {
    "dept": "Doubs",
    "serie": "B",
    "episode": "2026-10-27",
-   "etape": "silence"
+   "etape": "termine"
   },
   "26|2026-10-07|A": {
    "dept": "Drôme",
@@ -3297,7 +3297,7 @@
    "dept": "Haute-Marne",
    "serie": "B",
    "episode": "2026-10-27",
-   "etape": "silence"
+   "etape": "termine"
   },
   "53|2026-11-16|A": {
    "dept": "Mayenne",
@@ -3333,7 +3333,7 @@
    "dept": "Pyrénées-Atlantiques",
    "serie": "B",
    "episode": "2026-12-08",
-   "etape": "a_monter"
+   "etape": "attente_envoi_mail1"
   },
   "69|2026-11-17|B": {
    "dept": "Rhône",
