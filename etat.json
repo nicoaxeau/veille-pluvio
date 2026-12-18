@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-17T15:48:21+00:00",
+ "maj": "2026-12-18T15:44:50+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -3108,7 +3108,7 @@
    "dept": "Cher",
    "serie": "B",
    "episode": "2026-11-26",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "19|2026-11-17|B": {
    "dept": "Corrèze",
@@ -3242,7 +3242,7 @@
    "dept": "Dordogne",
    "serie": "B",
    "episode": "2026-12-09",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "25|2026-10-27|B": {
    "dept": "Doubs",
@@ -3261,6 +3261,12 @@
    "serie": "B",
    "episode": "2026-10-24",
    "etape": "termine"
+  },
+  "29|2026-12-16|B": {
+   "dept": "Finistère",
+   "serie": "B",
+   "episode": "2026-12-16",
+   "etape": "a_venir"
   },
   "30|2026-09-30|A": {
    "dept": "Gard",
@@ -3332,7 +3338,7 @@
    "dept": "Lot",
    "serie": "B",
    "episode": "2026-11-26",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "50|2026-10-23|B": {
    "dept": "Manche",
@@ -3386,7 +3392,7 @@
    "dept": "Pyrénées-Atlantiques",
    "serie": "B",
    "episode": "2026-12-08",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "69|2026-11-17|B": {
    "dept": "Rhône",
@@ -3429,6 +3435,12 @@
    "serie": "A",
    "episode": "2026-10-24",
    "etape": "termine"
+  },
+  "76|2026-12-16|B": {
+   "dept": "Seine-Maritime",
+   "serie": "B",
+   "episode": "2026-12-16",
+   "etape": "a_venir"
   },
   "79|2026-11-16|A": {
    "dept": "Deux-Sèvres",
@@ -3482,7 +3494,7 @@
    "dept": "Yonne",
    "serie": "B",
    "episode": "2026-12-11",
-   "etape": "a_venir"
+   "etape": "attente_envoi_mail1"
   },
   "90|2026-11-18|B": {
    "dept": "Territoire de Belfort",
