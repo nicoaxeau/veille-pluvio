@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-18T15:44:50+00:00",
+ "maj": "2026-12-19T14:58:41+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -3465,6 +3465,12 @@
    "serie": "A",
    "episode": "2026-10-07",
    "etape": "termine"
+  },
+  "83|2026-12-17|A": {
+   "dept": "Var",
+   "serie": "A",
+   "episode": "2026-12-17",
+   "etape": "a_venir"
   },
   "84|2026-10-07|A": {
    "dept": "Vaucluse",
