@@ -2954,9 +2954,9 @@
    "stats": {
     "contacts": 131,
     "delivres": 113,
-    "ouvertures": 20,
+    "ouvertures": 21,
     "clics": 0,
-    "desabos": 0
+    "desabos": 1
    }
   },
   "15145207": {
@@ -2975,7 +2975,7 @@
    "stats": {
     "contacts": 649,
     "delivres": 463,
-    "ouvertures": 102,
+    "ouvertures": 103,
     "clics": 0,
     "desabos": 5
    }
