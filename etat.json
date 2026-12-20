@@ -57,7 +57,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "06|2026-11-27|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-03",
    "mail1_envoye_le": "2026-12-07"
   },
@@ -102,7 +102,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "15|2026-11-27|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-03",
    "mail1_envoye_le": "2026-12-07"
   },
@@ -262,7 +262,7 @@
    "mail2_envoye_le": "2026-10-27"
   },
   "33|2026-11-29|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-06",
    "mail1_envoye_le": "2026-12-07"
   },
@@ -279,7 +279,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "38|2026-11-27|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-03",
    "mail1_envoye_le": "2026-12-07"
   },
@@ -300,6 +300,10 @@
    "mail1_monte_le": "2026-11-23",
    "mail1_envoye_le": "2026-11-24",
    "mail2_envoye_le": "2026-12-08"
+  },
+  "45|2026-12-13|B": {
+   "etape": "mail1_monte",
+   "mail1_monte_le": "2026-12-20"
   },
   "46|2026-11-26|B": {
    "etape": "mail2_envoye",
@@ -344,7 +348,7 @@
    "mail2_envoye_le": "2026-12-07"
   },
   "58|2026-11-29|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-06",
    "mail1_envoye_le": "2026-12-07"
   },
@@ -2992,6 +2996,84 @@
    "liste_id": 10668357,
    "titre": "J+7 - Pluies - Yonne",
    "objet": "Yonne : après un mois pluvieux"
+  },
+  "15151771": {
+   "cle": "45|2026-12-13|B",
+   "dept": "45",
+   "nom_dept": "Loiret",
+   "serie": "B",
+   "episode": "2026-12-13",
+   "etape": "mail1",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10669054,
+   "titre": "J+7 - Pluies - Loiret",
+   "objet": "Loiret : après un mois pluvieux"
+  },
+  "15151772": {
+   "cle": "06|2026-11-27|B",
+   "dept": "06",
+   "nom_dept": "Alpes-Maritimes",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail2",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10664444,
+   "titre": "J+21 - Pluies - Alpes-Maritimes",
+   "objet": "Alpes-Maritimes : rien n'est apparu ? 💧"
+  },
+  "15151774": {
+   "cle": "15|2026-11-27|B",
+   "dept": "15",
+   "nom_dept": "Cantal",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail2",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10664446,
+   "titre": "J+21 - Pluies - Cantal",
+   "objet": "Cantal : rien n'est apparu ? 💧"
+  },
+  "15151775": {
+   "cle": "33|2026-11-29|B",
+   "dept": "33",
+   "nom_dept": "Gironde",
+   "serie": "B",
+   "episode": "2026-11-29",
+   "etape": "mail2",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10665118,
+   "titre": "J+21 - Pluies - Gironde",
+   "objet": "Gironde : rien n'est apparu ? 💧"
+  },
+  "15151776": {
+   "cle": "38|2026-11-27|B",
+   "dept": "38",
+   "nom_dept": "Isère",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail2",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10664447,
+   "titre": "J+21 - Pluies - Isère",
+   "objet": "Isère : rien n'est apparu ? 💧"
+  },
+  "15151777": {
+   "cle": "58|2026-11-29|B",
+   "dept": "58",
+   "nom_dept": "Nièvre",
+   "serie": "B",
+   "episode": "2026-11-29",
+   "etape": "mail2",
+   "monte_le": "2026-12-20",
+   "envoi_prevu": "2026-12-21",
+   "liste_id": 10665119,
+   "titre": "J+21 - Pluies - Nièvre",
+   "objet": "Nièvre : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
