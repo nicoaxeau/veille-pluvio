@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-20T15:14:10+00:00",
+ "maj": "2026-12-21T18:54:59+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -3123,7 +3123,7 @@
    "dept": "Alpes-Maritimes",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "07|2026-10-07|A": {
    "dept": "Ardèche",
@@ -3172,7 +3172,7 @@
    "dept": "Cantal",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "16|2026-10-07|A": {
    "dept": "Charente",
@@ -3372,7 +3372,7 @@
    "dept": "Gironde",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "34|2026-09-30|A": {
    "dept": "Hérault",
@@ -3390,7 +3390,7 @@
    "dept": "Isère",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "39|2026-11-21|B": {
    "dept": "Jura",
@@ -3414,7 +3414,7 @@
    "dept": "Loiret",
    "serie": "B",
    "episode": "2026-12-13",
-   "etape": "a_monter"
+   "etape": "attente_envoi_mail1"
   },
   "46|2026-11-26|B": {
    "dept": "Lot",
@@ -3462,7 +3462,7 @@
    "dept": "Nièvre",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "62|2026-11-17|A": {
    "dept": "Pas-de-Calais",
