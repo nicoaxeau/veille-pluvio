@@ -46,7 +46,7 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "05|2026-11-27|B": {
-   "etape": "mail1_envoye",
+   "etape": "mail2_monte",
    "mail1_monte_le": "2026-12-03",
    "mail1_envoye_le": "2026-12-08"
   },
@@ -3137,6 +3137,19 @@
     "clics": 0,
     "desabos": 0
    }
+  },
+  "15153846": {
+   "cle": "05|2026-11-27|B",
+   "dept": "05",
+   "nom_dept": "Hautes-Alpes",
+   "serie": "B",
+   "episode": "2026-11-27",
+   "etape": "mail2",
+   "monte_le": "2026-12-21",
+   "envoi_prevu": "2026-12-22",
+   "liste_id": 10664442,
+   "titre": "J+21 - Pluies - Hautes-Alpes",
+   "objet": "Hautes-Alpes : rien n'est apparu ? 💧"
   }
  },
  "detection_cron": {
