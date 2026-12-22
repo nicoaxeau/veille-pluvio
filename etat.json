@@ -46,9 +46,10 @@
    "mail2_envoye_le": "2026-10-28"
   },
   "05|2026-11-27|B": {
-   "etape": "mail2_monte",
+   "etape": "mail2_envoye",
    "mail1_monte_le": "2026-12-03",
-   "mail1_envoye_le": "2026-12-08"
+   "mail1_envoye_le": "2026-12-08",
+   "mail2_envoye_le": "2026-12-22"
   },
   "06|2026-10-07|A": {
    "etape": "mail2_envoye",
@@ -3007,7 +3008,7 @@
    "stats": {
     "contacts": 43,
     "delivres": 41,
-    "ouvertures": 8,
+    "ouvertures": 9,
     "clics": 0,
     "desabos": 1
    }
@@ -3028,8 +3029,8 @@
    "stats": {
     "contacts": 137,
     "delivres": 111,
-    "ouvertures": 16,
-    "clics": 0,
+    "ouvertures": 19,
+    "clics": 1,
     "desabos": 3
    }
   },
@@ -3049,7 +3050,7 @@
    "stats": {
     "contacts": 531,
     "delivres": 446,
-    "ouvertures": 91,
+    "ouvertures": 117,
     "clics": 0,
     "desabos": 2
    }
@@ -3070,7 +3071,7 @@
    "stats": {
     "contacts": 15,
     "delivres": 14,
-    "ouvertures": 1,
+    "ouvertures": 2,
     "clics": 0,
     "desabos": 0
    }
@@ -3090,8 +3091,8 @@
    "envoye_le": "2026-12-21",
    "stats": {
     "contacts": 1303,
-    "delivres": 1023,
-    "ouvertures": 194,
+    "delivres": 1021,
+    "ouvertures": 241,
     "clics": 1,
     "desabos": 3
    }
@@ -3112,7 +3113,7 @@
    "stats": {
     "contacts": 466,
     "delivres": 396,
-    "ouvertures": 65,
+    "ouvertures": 74,
     "clics": 0,
     "desabos": 3
    }
@@ -3133,7 +3134,7 @@
    "stats": {
     "contacts": 21,
     "delivres": 16,
-    "ouvertures": 0,
+    "ouvertures": 2,
     "clics": 0,
     "desabos": 0
    }
@@ -3149,7 +3150,15 @@
    "envoi_prevu": "2026-12-22",
    "liste_id": 10664442,
    "titre": "J+21 - Pluies - Hautes-Alpes",
-   "objet": "Hautes-Alpes : rien n'est apparu ? 💧"
+   "objet": "Hautes-Alpes : rien n'est apparu ? 💧",
+   "envoye_le": "2026-12-22",
+   "stats": {
+    "contacts": 61,
+    "delivres": 53,
+    "ouvertures": 5,
+    "clics": 0,
+    "desabos": 0
+   }
   }
  },
  "detection_cron": {
