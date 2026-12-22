@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-21T18:54:59+00:00",
+ "maj": "2026-12-22T16:43:49+00:00",
  "bascule": "2026-10-14",
  "parametres": {
   "pic_mm": 30.0,
@@ -3187,7 +3187,7 @@
    "dept": "Hautes-Alpes",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "mail2_a_venir"
+   "etape": "attente_envoi_mail2"
   },
   "06|2026-10-07|A": {
    "dept": "Alpes-Maritimes",
@@ -3199,7 +3199,7 @@
    "dept": "Alpes-Maritimes",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "07|2026-10-07|A": {
    "dept": "Ardèche",
@@ -3212,6 +3212,12 @@
    "serie": "A",
    "episode": "2026-10-24",
    "etape": "termine"
+  },
+  "09|2026-12-20|A": {
+   "dept": "Ariège",
+   "serie": "A",
+   "episode": "2026-12-20",
+   "etape": "a_venir"
   },
   "11|2026-10-04|A": {
    "dept": "Aude",
@@ -3248,7 +3254,7 @@
    "dept": "Cantal",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "16|2026-10-07|A": {
    "dept": "Charente",
@@ -3448,7 +3454,7 @@
    "dept": "Gironde",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "34|2026-09-30|A": {
    "dept": "Hérault",
@@ -3466,7 +3472,7 @@
    "dept": "Isère",
    "serie": "B",
    "episode": "2026-11-27",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "39|2026-11-21|B": {
    "dept": "Jura",
@@ -3490,7 +3496,7 @@
    "dept": "Loiret",
    "serie": "B",
    "episode": "2026-12-13",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "46|2026-11-26|B": {
    "dept": "Lot",
@@ -3538,7 +3544,7 @@
    "dept": "Nièvre",
    "serie": "B",
    "episode": "2026-11-29",
-   "etape": "attente_envoi_mail2"
+   "etape": "silence"
   },
   "62|2026-11-17|A": {
    "dept": "Pas-de-Calais",
@@ -3658,7 +3664,7 @@
    "dept": "Yonne",
    "serie": "B",
    "episode": "2026-12-11",
-   "etape": "attente_envoi_mail1"
+   "etape": "mail2_a_venir"
   },
   "90|2026-11-18|B": {
    "dept": "Territoire de Belfort",
